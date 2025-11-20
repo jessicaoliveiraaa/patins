@@ -43,5 +43,6 @@ h2 {
 
 a {
   color: inherit;
-  text-align: none;
+  /* text-align: none; */
+  text-decoration: none;
 }
