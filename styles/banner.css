@@ -9,7 +9,7 @@
     padding-block: 1rem;
   }
 
-  & .rolling {
+   .rolling {
     display: flex;
     gap: 1.5rem;
 
@@ -35,9 +35,9 @@
   }
 }
 
-
 @keyframes rolling {
   to {
     transform: translateX(-132px);
   }
 }
+
